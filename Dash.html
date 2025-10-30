@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard | Tourism Info System</title>
+    <style type="text/scss">
+        body {
+            background: #e0f7fa;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+
+            header {
+                background: #0288d1;
+                color: white;
+                padding: 15px;
+                text-align: center;
+                font-size: 20px;
+            }
+
+            .container {
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 30px;
+
+                .card {
+                    background: #fff;
+                    padding: 20px;
+                    border-radius: 8px;
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                    margin: 10px;
+                    width: 300px;
+                }
+
+                input, select, button {
+                    width: 100%;
+                    padding: 8px;
+                    margin: 8px 0;
+                    border-radius: 5px;
+                    border: 1px solid #ccc;
+                    font-size: 14px;
+                }
+
+                button {
+                    background: #0288d1;
+                    color: white;
+                    border: none;
+                    cursor: pointer;
+                    transition: background 0.3s;
+
+                    &:hover {
+                        background: #0277bd;
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Welcome, User! | Tourism Info System
+</header>
+
+<div class="container">
+    <!-- Search Destinations -->
+    <div class="card">
+        <h3>Search Destination</h3>
+        <input type="text" placeholder="Enter city or place">
+        <button>Search</button>
+    </div>
+
+    <!-- Book Hotel -->
+    <div class="card">
+        <h3>Book Hotel</h3>
+        <input type="text" placeholder="Hotel Name">
+        <input type="date" placeholder="Check-in Date">
+        <input type="date" placeholder="Check-out Date">
+        <select>
+            <option>Select Room Type</option>
+            <option>Single</option>
+            <option>Double</option>
+            <option>Suite</option>
+        </select>
+        <button>Book Now</button>
+    </div>
+</div>
+
+</body>
+</html>
